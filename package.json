@@ -1,0 +1,24 @@
+{
+  "name": "doctor-appointment-booking-system",
+  "version": "1.0.0",
+  "description": "Full-Stack Doctor Appointment Booking System (Unified)",
+  "main": "backend/server.js",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start": "node backend/server.js",
+    "dev:backend": "node --watch backend/server.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build:frontend"
+  },
+  "keywords": [
+    "doctor-booking",
+    "appointment-system",
+    "react",
+    "express",
+    "mongodb",
+    "socketio"
+  ],
+  "author": "",
+  "license": "ISC"
+}
